@@ -2035,8 +2035,8 @@ $('contents').onclick=()=>openPanel('index','Front shaft supports','Design itera
  '<div class="index-list">'+pages.map((p,k)=>
    `<button class="index-link" data-to="${supportStart+k}" ${index===k?'aria-current="step"':''}><span>${pad(k+1)}</span>${k===modelSheet?icon('cube'):'<img width="75" height="61" src="'+plate(p.sketch)+'" alt="">'}<b>${p.name}</b>${icon('chev')}</button>`).join('')+'</div>');
 $('about').onclick=()=>openPanel('about','Mechanical engineering','Milo Walder',
-  `<div class="bio"><p>I study mechanical engineering at the University of Maryland, College Park. On Terps Racing’s Baja SAE team, I work on the drivetrain of our off-road car.</p>
-  <p>I use this notebook to show how the parts I design take shape, from early studies to the details that let them fit the car.</p>
+  `<div class="bio"><p>I study Mechanical Engineering at the University of Maryland, and I am passionate about applying engineering problem-solving to make real world solutions.</p>
+  <p>This portfolio highlights some of my past projects, showing my design process as I work from research and ideation to finished products.</p>
   <button class="view-studies" data-to="${active}">${icon('notebook')}<span>Return to the notebook</span></button></div>`);
 function showFiles(first=0){
  const item=pages[index];
