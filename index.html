@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f4ec">
+  <meta name="description" content="Milo Walder’s engineering notebook with Baja SAE drivetrain projects, an autonomous vehicle, nuclear risk research, a garage transformation and TradePocket, a removable tool organizer for hoodies.">
+  <title>Milo Walder — Engineering Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NCA0MCIgZmlsbD0ibm9uZSI+CiA8cGF0aCBkPSJNMyAzNiAxMyA1aDZsMyAxOUwzNiA1aDVMMzEgMzYiIHN0cm9rZT0iIzIwMjExZiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49ImJldmVsIi8+CiA8cGF0aCBkPSJtMzYgMzYgMTUtMjIgMyAyMWgzTDcyIDQiIHN0cm9rZT0iIzIwMjExZiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49ImJldmVsIi8+Cjwvc3ZnPgo=" type="image/svg+xml">
+  <link rel="preload" href="assets/drawings/support-0.svg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="notebook.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="chev" viewBox="0 0 24 24"><path d="m9.5 5.7 6.3 6.3-6.3 6.3"/></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="notebook" viewBox="0 0 24 24"><rect x="5" y="3" width="15.5" height="18" rx="2"/><path d="M9 3v18M2.5 7h4m-4 5h4m-4 5h4M12.5 8H17m-4.5 3h3"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+      <symbol id="garage-mark" viewBox="0 0 34 27"><path d="M1 11 17 1l16 10M4 10v15h26V10M9 25V12h16v13M9 16h16M9 20h16M16 8h2"/></symbol>
+      <symbol id="chip-mark" viewBox="0 0 30 26"><rect x="6" y="4" width="18" height="18" rx="2"/><path d="M10 8h10v10H10zM10 1v3m5-3v3m5-3v3m-10 18v3m5-3v3m5-3v3M2 8h4m-4 5h4m-4 5h4M24 8h4m-4 5h4m-4 5h4"/></symbol>
+      <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9.2 5.2v9.7L12 22l-9.2-5.1V7.2L12 2Zm-9 5.3 9 5.2 9-5.2M12 12.5v9.1"/></symbol>
+      <symbol id="index-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+      <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="flag" viewBox="0 0 32 24">
+       <path d="M2 22 6 2" stroke-width="2"/><path fill="currentColor" stroke="none" d="M6 2h6l-1.1 5H5zm10.9 5L18 2h6l-1.1 5zM10.9 7h6l-1 5h-6zm12 0h6l-1 5h-6zm-18 5h5l-1 5h-5zm11 0h6l-1 5h-6z"/>
+      </symbol>
+    </defs>
+  </svg>
+  <div id="scroll-space">
+    <div class="project-window on-cover">
+      <header class="mast">
+        <div class="identity">
+          <button type="button" class="brand" data-to="0" aria-label="Milo Walder, portfolio home" title="Portfolio home">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NCA0MCIgZmlsbD0ibm9uZSI+CiA8cGF0aCBkPSJNMyAzNiAxMyA1aDZsMyAxOUwzNiA1aDVMMzEgMzYiIHN0cm9rZT0iIzIwMjExZiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49ImJldmVsIi8+CiA8cGF0aCBkPSJtMzYgMzYgMTUtMjIgMyAyMWgzTDcyIDQiIHN0cm9rZT0iIzIwMjExZiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWpvaW49ImJldmVsIi8+Cjwvc3ZnPgo=" alt="" width="56" height="32"><span>Milo Walder</span>
+          </button>
+          <span class="profession">Mechanical Engineering</span>
+        </div>
+        <nav class="project-tabs segments" aria-label="Projects">
+          <button type="button" id="cover-link" aria-label="Home" aria-controls="project-index" title="Back to the cover page"><svg class="icon" aria-hidden="true"><use href="#index-grid"/></svg><span>Home</span></button>
+          <button type="button" data-project="0" aria-label="CVT Cover" aria-controls="cvt-case">CVT<span class="cover-word"> Cover</span></button>
+          <button type="button" data-project="1" aria-label="Front Shaft Supports" aria-controls="shaft-supports"><span class="long-name">Front Shaft </span>Supports</button>
+          <button type="button" data-project="2" aria-label="Over Terrain Vehicle" aria-controls="over-terrain-vehicle"><span class="long-otv">Over Terrain Vehicle</span><span class="short-otv">OTV</span></button>
+          <button type="button" data-project="3" aria-label="Nuclear Risk Research" aria-controls="nuclear-research">Research</button>
+          <button type="button" data-project="4" aria-label="Garage Transformation" aria-controls="garage-transformation">Garage</button>
+          <button type="button" data-project="5" aria-label="TradePocket" aria-controls="trade-pocket">Trade<span class="long-trade">Pocket</span></button>
+        </nav>
+        <div class="mast-actions">
+          <button class="toplink inactive" id="case-contents" aria-haspopup="dialog">Design process <svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+          <button class="toplink inactive" id="contents" aria-haspopup="dialog">Iterations <svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+          <button class="toplink inactive" id="otv-notes" aria-haspopup="dialog">Build notes <svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+          <button class="toplink inactive" id="plant-notes" aria-haspopup="dialog">Original map <svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+          <button class="toplink inactive" id="garage-gallery" aria-haspopup="dialog">All photos <svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+          <button class="toplink inactive" id="trade-photos" aria-haspopup="dialog">All photos <svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+          <button class="toplink" id="about" aria-haspopup="dialog">About me</button>
+        </div>
+      </header>
+      <main id="portfolio">
+        <section id="project-index" aria-labelledby="portfolio-title">
+          <div class="binding" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="title-grid">
+            <div class="title-copy">
+              <h1 id="portfolio-title">Engineering <span class="marked">Portfolio</span></h1>
+              <p>Mechanical Engineering <span aria-hidden="true">/</span> University of Maryland</p>
+            </div>
+            <nav class="project-prints" aria-label="Choose a project"></nav>
+          </div>
+        </section>
+        <section id="cvt-case" inert aria-labelledby="case-title">
+          <div id="case-board" data-phase="0">
+            <div class="case-title">
+              <div class="kicker"><svg class="icon"><use href="#flag"/></svg>Terps Racing <i>/</i> Baja SAE</div>
+              <h2 id="case-title">CVT <span class="marked">Cover</span></h2>
+              <p>For our Baja SAE car, I redesigned the CVT cover and input shaft guard to speed up pit stops and withstand vibration.</p>
+              <button type="button" class="view-studies" id="case-model" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#cube"/></svg><span>3D assembly</span></button>
+            </div>
+            <span id="active-phase" aria-live="polite" class="sr-only"></span>
+            <svg class="belt" viewBox="0 0 640 410" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+              <g transform="rotate(-13 320 205)">
+                <path d="M156 79 A127 127 0 1 0 156 331 L477 351 A147 147 0 1 0 477 59Z" stroke-dasharray="10 6" opacity=".55"/>
+                <path d="M156 103 A103 103 0 1 0 156 307 L477 327 A123 123 0 1 0 477 83Z" stroke-width="4"/>
+                <circle cx="162" cy="205" r="92"/><circle cx="162" cy="205" r="36"/><circle cx="162" cy="205" r="18"/>
+                <circle cx="485" cy="205" r="112"/><circle cx="485" cy="205" r="52"/><circle cx="485" cy="205" r="23"/>
+                <path d="M10 205H638M162 49V361M485 23V387" stroke-dasharray="27 5 5 5" stroke-width="1"/>
+              </g>
+            </svg>
+            <div id="case-steps"></div>
+            <div id="case-path" aria-hidden="true">
+              <svg class="route first-route" viewBox="0 0 155 150" fill="none" preserveAspectRatio="none">
+                <path pathLength="1" d="M6 144C61 138 124 101 125 10M10 141C69 135 120 91 125 14" />
+                <path pathLength="1" d="M104 38 Q118 21 125 7 Q130 22 142 37M105 37 Q118 21 124 9"/>
+              </svg>
+              <svg class="route second-route" viewBox="0 0 135 122" fill="none" preserveAspectRatio="none">
+                <path pathLength="1" d="M6 110C48 108 98 84 104 10M12 107Q90 98 104 13"/>
+                <path pathLength="1" d="M82 32Q94 21 105 7L119 37M84 33L104 10"/>
+              </svg>
+            </div>
+            <button type="button" id="last-print" hidden aria-label="See the finished cover" aria-haspopup="dialog"><img alt="Finished carbon and Kevlar cover"><span>The finished cover</span><i class="tape" aria-hidden="true"></i></button>
+          </div>
+        </section>
+        <section class="desk" id="shaft-supports" inert aria-labelledby="shaft-title">
+          <div class="spread">
+            <div class="story">
+              <div class="kicker"><svg class="icon"><use href="#flag"/></svg>Terps Racing <i>/</i> Baja SAE</div>
+              <div id="entry">
+                <h2 id="shaft-title">Front Shaft <br><span class="marked">Supports</span></h2>
+                <div class="description" id="sheet-copy" aria-live="polite" aria-atomic="true">I used topology optimization to lighten the aluminum supports that connect our Baja SAE car’s front shaft bearings to the chassis.</div>
+              </div>
+              <div class="sheet-actions">
+                <div class="cover-actions">
+                  <button class="view-studies" id="viewModel" type="button"><svg class="icon"><use href="#cube"/></svg><span>View 3D model</span></button>
+                  <button class="view-studies" id="studies" aria-haspopup="dialog"><svg class="icon"><use href="#notebook"/></svg><span>View design notes</span></button>
+                </div>
+                <div id="prints" hidden role="group" aria-label="Sheet views"></div>
+                <div id="views" class="segments" role="group" aria-label="Model orientation" hidden>
+                  <button data-view="iso" aria-pressed="true">Angled</button><button data-view="front" aria-pressed="false">Front</button><button data-view="back" aria-pressed="false">Back</button><button data-view="edge" aria-pressed="false">Edge</button>
+                </div>
+              </div>
+            </div>
+            <div class="artwork">
+              <div class="stack">
+                <div class="paper spare s3" aria-hidden="true"></div>
+                <div class="paper spare s2" aria-hidden="true"></div>
+                <div class="paper spare s1" aria-hidden="true"></div>
+                <div id="leaves" class="paper face" aria-hidden="true">
+                  <img class="sketch" src="assets/drawings/support-0.svg" alt="">
+                </div>
+                <canvas hidden id="model" tabindex="0" role="img" aria-label="Rotatable front shaft support. Drag or use the arrow keys to turn the part. Press Enter for the starting angle."></canvas>
+                <button id="inspect" aria-label="View the original drawings and design notes" aria-haspopup="dialog"></button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="over-terrain-vehicle" inert aria-labelledby="otv-title">
+          <div class="otv-page">
+            <div class="otv-intro">
+              <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#chip-mark"/></svg> UMD <i>/</i> ENES100</div>
+              <h2 id="otv-title">Over Terrain <span class="marked">Vehicle</span></h2>
+              <p>In UMD’s engineering design course, I led electronics and programming for our team of eight. Our autonomous robot had to deliver marbles, read voltage and detect LED colors.</p>
+            </div>
+            <div class="otv-album" role="group" aria-label="Vehicle scrapbook"></div>
+          </div>
+        </section>
+        <section id="nuclear-research" inert aria-labelledby="plant-title">
+          <div class="plant-layout">
+            <div class="plant-intro">
+              <div class="kicker">
+                <svg class="icon" viewBox="-18 -15 36 30" aria-hidden="true">
+                  <ellipse rx="16" ry="5.6"/><ellipse rx="16" ry="5.6" transform="rotate(60)"/><ellipse rx="16" ry="5.6" transform="rotate(-60)"/><circle r="1.75" fill="currentColor" stroke="none"/>
+                </svg>
+                UMD <i>/</i> Risk &amp; Decision Analysis Lab
+              </div>
+              <h2 id="plant-title">Nuclear Risk <span class="marked">Research</span></h2>
+            </div>
+            <div class="plant-copy">
+              <p>At UMD’s Risk and Decision Analysis Laboratory, I worked on dynamic probabilistic risk assessment for nuclear power plants.</p>
+              <p>The graduate student I worked with aimed to train a machine learning model on ASYST simulation results. A faster, lower-fidelity surrogate could help us compare more accident scenarios.</p>
+              <p>ASYST was new to our lab. I learned to read the input decks we received and drew maps so the team could trace connections between components.</p>
+            </div>
+            <a class="plant-award" href="https://me.umd.edu/news/story/donor-spotlight-maria-korsnick" target="_blank" rel="noopener noreferrer">
+              <svg class="medal" viewBox="0 0 50 62" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+                <path fill="#d0e0ed" d="m14 35-8 22 9-4 5 7 5-20 7 20 4-8 9 4-9-22"/>
+                <path fill="#fae6b4" d="m24 2 5 2 6-.2 3 5 5 2 .5 5 4 5-3.2 5-.4 6-5 2.5-2.5 5-5 .4-5.2 3.3-5-2.7-5.7.1-3-4.9-5-2-.8-5.6-3.9-4.4 3.1-5.8.2-5.5 5-2.9 2.2-4.8 6-.3Z"/>
+                <circle cx="25" cy="22.5" r="14.8" stroke-width="1.3"/><path d="m25 12.5 3 6.6 7 .9-5 5 1.2 7-6.2-3.5-6.4 3.3 1.4-7-5-5 7-1Z" fill="#e6b456"/>
+              </svg>
+              <span><small>Recipient <i>/</i> August 2026</small>Maria and Michael Korsnick Nuclear Engineering Innovation Award</span>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg>
+            </a>
+            <div class="plant-figure">
+              <button type="button" class="plant-print" aria-label="View my original component map" aria-haspopup="dialog">
+                <span class="plant-drawing"></span>
+                <span class="plant-legend"><span id="plant-caption"></span> <svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+                <i class="tape" aria-hidden="true"></i>
+              </button>
+              <div class="segments" role="group" aria-label="Research notebook">
+                <button type="button" aria-pressed="true">Input deck</button>
+                <button type="button" aria-pressed="false">My map</button>
+                <button type="button" aria-pressed="false">Surrogate</button>
+              </div>
+              <p id="plant-detail" aria-live="polite" aria-atomic="true"></p>
+            </div>
+            <template id="plant-source">
+              <img src="assets/research/component-map.webp" width="1770" height="1159" alt="My model diagram. Blue blocks trace the primary circuit through the core and pump. Green blocks trace the secondary side from feedwater to the steam outlet. Arrows connect numbered components.">
+            </template>
+          </div>
+        </section>
+        <section id="garage-transformation" inert aria-labelledby="garage-title">
+          <div class="garage-page">
+            <div class="garage-intro">
+              <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#garage-mark"/></svg>~50 hours <i>/</i> Personal Project</div>
+              <h2 id="garage-title">Garage <span class="marked">Transformation</span></h2>
+            </div>
+            <div id="garage-copy">
+              <p>As a personal summer project, I turned our packed garage into a hangout. With help from friends, I cleared it out, cleaned the concrete floor and laid vinyl mats.</p>
+              <p>I strung lights across the rafters and set up a projector screen. Now there’s room for bubble hockey and an NES hooked up to an old CRT.</p>
+            </div>
+            <button type="button" id="garage-photos" aria-haspopup="dialog">
+              <span class="garage-stack" aria-hidden="true"></span>
+              <span>View all 10 photos</span>
+              <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+            </button>
+            <figure class="garage-print">
+              <i class="tape" aria-hidden="true"></i>
+              <div class="wipe" id="garage-wipe">
+                <img id="garage-after-photo" draggable="false" alt="After the renovation, string lights illuminate the seating, jerseys and hockey table.">
+                <div class="wipe-before"><img id="garage-before-photo" draggable="false" alt="Before the renovation, tires, a mower, bikes and a hockey net filled the garage."></div>
+                <span class="wipe-tag" aria-hidden="true">Before</span>
+                <span class="wipe-tag" aria-hidden="true">After</span>
+                <span class="wipe-divider" aria-hidden="true"><i></i></span>
+                <input type="range" min="0" max="100" value="39" id="garage-slider" aria-label="Compare the garage before and after renovation" aria-describedby="garage-instructions">
+              </div>
+              <figcaption id="garage-instructions">
+                <svg viewBox="0 0 83 18" aria-hidden="true"><path d="M80 8Q38 11 3 8M16 1 3 8l14 8"/></svg>
+                Drag to compare
+                <svg viewBox="0 0 83 18" aria-hidden="true"><path d="M3 9Q45 12 80 8M66 2 80 8l-15 8"/></svg>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+        <section id="trade-pocket" inert aria-labelledby="trade-title">
+          <div class="trade-board">
+            <div class="trade-intro">
+              <div class="kicker">
+                <svg class="icon" viewBox="0 0 32 28" aria-hidden="true">
+                  <path d="M4 3h24v16l-12 6-12-6Z M4 7h24"/><path stroke-dasharray="1.5 3" d="M7 10v7l9 4.5 9-4.5v-7"/>
+                </svg>
+                Ithaca HS <i>/</i> EDD Capstone
+              </div>
+              <h2 id="trade-title">Trade<span class="marked">Pocket</span></h2>
+              <div class="trade-leads"></div>
+            </div>
+            <div id="trade-entry" aria-live="polite" aria-atomic="true"></div>
+            <div class="trade-prints">
+              <svg class="iteration-arrows" viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M267 60q28 -28 64 -6m-6 -15 9 17 -19 2"/>
+                <path d="M540 201q35 67 -52 96m11 -16 -14 17 20 5"/>
+              </svg>
+            </div>
+            <nav class="trade-path" aria-label="TradePocket design stages"></nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <aside class="rail" aria-label="Project navigation" hidden>
+    <button type="button" id="previous-project" aria-label="Previous project" disabled><svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+    <div id="ruler" role="scrollbar" tabindex="0" aria-label="Portfolio progress" aria-orientation="vertical" aria-controls="portfolio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="track" aria-hidden="true"><div class="thumb"></div></div>
+    </div>
+    <button type="button" id="next-project" aria-label="Next project"><svg class="icon" aria-hidden="true"><use href="#chev"/></svg></button>
+  </aside>
+  <dialog id="panel" aria-labelledby="panelTitle">
+    <div class="panel-body">
+      <div class="panel-head"><div><div class="meta" id="panelMeta"></div><h2 id="panelTitle"></h2></div><button class="round close" autofocus aria-label="Close" type="button"><svg class="icon"><use href="#cross"/></svg></button></div>
+      <div id="panelContent"></div>
+    </div>
+  </dialog>
+  <noscript><style>#scroll-space,.project-window,#portfolio{position:static;display:block;height:auto;overflow:visible} .view-studies,nav,.mast-actions,#inspect,#garage-photos,.garage-print{display:none} #portfolio>section{height:100svh;transform:none!important}</style><div class="no-js">JavaScript enables the interactive project notebook. <a href="assets/studies/art-023.png">Open the support layout drawing</a>.</div></noscript>
+</body>
+</html>
