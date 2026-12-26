@@ -1786,7 +1786,7 @@ const previews=[
  '<img src="'+caseImage('case')+'" alt="">',
  studySVG(14),
  '<img src="'+otvAsset('prototype.jpg')+'" alt="">',
- plantDiagram(true),
+ '<img src="assets/research/component-map.webp" alt="">',
  '<img src="'+garageImage('finished')+'" alt="">',
  '<img src="'+tradeImage('hoodie')+'" alt="">'
 ];
